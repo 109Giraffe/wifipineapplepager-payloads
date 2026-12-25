@@ -1,9 +1,0 @@
-{
-  "payload": "spectrumwatch-stop",
-  "parent": "user/general",
-  "key": "user~general~spectrumwatch-stop",
-  "title": "SpectrumWatch Stop",
-  "author": "Sky_Hex",
-  "description": "Stop passive SpectrumWatch monitoring",
-  "version": "1.0"
-}

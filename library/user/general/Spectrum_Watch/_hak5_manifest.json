@@ -4,6 +4,6 @@
   "key": "user~general~spectrumwatch",
   "title": "SpectrumWatch",
   "author": "Sky_Hex",
-  "description": "Passive WiFi and Bluetooth interference anomaly monitoring",
-  "version": "1.0"
+  "description": "Passive Wi-Fi and Bluetooth receive-activity anomaly monitoring",
+  "version": "2.1"
 }
