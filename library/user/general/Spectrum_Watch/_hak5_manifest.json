@@ -1,0 +1,9 @@
+{
+  "payload": "spectrumwatch",
+  "parent": "user/general",
+  "key": "user~general~spectrumwatch",
+  "title": "SpectrumWatch",
+  "author": "Sky_Hex",
+  "description": "Passive WiFi and Bluetooth interference anomaly monitoring",
+  "version": "1.0"
+}
