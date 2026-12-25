@@ -1,0 +1,9 @@
+{
+  "payload": "spectrumwatch-start",
+  "parent": "user/general",
+  "key": "user~general~spectrumwatch-start",
+  "title": "SpectrumWatch Start",
+  "author": "Sky_Hex",
+  "description": "Start passive SpectrumWatch monitoring",
+  "version": "1.0"
+}
